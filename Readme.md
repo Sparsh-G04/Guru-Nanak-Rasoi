@@ -1,4 +1,4 @@
-# Tandoori Rasoi — React App (Vite)
+# Guru Nanak Rasoi
 
 Minimal Vite + React scaffold created from the original component saved in `index.html`.
 
